@@ -1,0 +1,8 @@
+ - name: besan
+   hosts: local
+   become: true
+   tasks:
+     - name: besan
+       debug:
+         msg: "yash"   
+
